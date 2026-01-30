@@ -1,0 +1,5 @@
+playwright
+recipe-scrapers
+pandas
+openpyxl
+pillow
